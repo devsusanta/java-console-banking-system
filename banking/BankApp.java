@@ -60,7 +60,6 @@ public class BankApp {
 
                     if (!Double.isFinite(minDeposit) || minDeposit < 500) {
                         System.out.println("Enter a valid deposit of at least 500!");
-                        System.out.println(!Double.isFinite(minDeposit));
                         continue;
                     }
 
